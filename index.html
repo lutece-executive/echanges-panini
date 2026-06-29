@@ -490,13 +490,26 @@ const sb = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
    Par équipe : n°1 écusson (foil), n°13 photo, le reste = joueurs.
    ============================================================ */
 const SPECIALS = [
-  ['F1','Logo Panini'],['F2','Emblème officiel'],['F3','Mascotte officielle'],['F4','Trophée'],
-  ['F5','Ballon officiel'],['F6','Affiche du tournoi'],['F7','Pays-hôte — États-Unis'],
-  ['F8','Pays-hôte — Canada'],['F9','Pays-hôte — Mexique'],
-  ['F10','Histoire — Uruguay 1930'],['F11','Histoire — Italie 1938'],['F12','Histoire — Brésil 1970'],
-  ['F13','Histoire — RFA 1974'],['F14','Histoire — Argentine 1978'],['F15','Histoire — Italie 1982'],
-  ['F16','Histoire — Argentine 1986'],['F17','Histoire — France 1998'],['F18','Histoire — Espagne 2010'],
-  ['F19','Histoire — Allemagne 2014'],['F20','Histoire — Argentine 2022']
+  ['00','Panini — We Are Panini'],
+  ['FWC1','Emblème officiel'],
+  ['FWC2','Emblème officiel (2)'],
+  ['FWC3','Mascottes officielles'],
+  ['FWC4','Slogan officiel'],
+  ['FWC5','Ballon officiel'],
+  ['FWC6','Pays-hôte — Canada'],
+  ['FWC7','Pays-hôte — Mexique'],
+  ['FWC8','Pays-hôte — États-Unis'],
+  ['FWC9','Histoire — Italie 1934'],
+  ['FWC10','Histoire — Uruguay 1950'],
+  ['FWC11','Histoire — RFA 1954'],
+  ['FWC12','Histoire — Brésil 1962'],
+  ['FWC13','Histoire — RFA 1974'],
+  ['FWC14','Histoire — Argentine 1986'],
+  ['FWC15','Histoire — Brésil 1994'],
+  ['FWC16','Histoire — Brésil 2002'],
+  ['FWC17','Histoire — Italie 2006'],
+  ['FWC18','Histoire — Allemagne 2014'],
+  ['FWC19','Histoire — Argentine 2022']
 ];
 // [code, nom, groupe, hôte?]  —  ordre de l'album = ordre des groupes A→L
 const TEAMS = [
